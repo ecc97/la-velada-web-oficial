@@ -26,4 +26,4 @@ export default defineConfig({
   integrations: [sitemap()],
 
   site: 'https://www.infolavelada.com/',
-})
+});
